@@ -1,0 +1,21 @@
+.filter-container {
+  width: 12rem;
+  padding: 0.8rem 1rem;
+  background-color: white;
+  border-radius: 0.4rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.filter-container select {
+  width: 100%;
+  border: none;
+  background: transparent;
+  font-size: 0.8rem;
+  color: inherit;
+  outline: none;
+}
+
+body.dark .filter-container {
+  background-color: #2b3945;
+  color: #ffffff;
+}
